@@ -65,20 +65,6 @@ The following analysis has been performed:
 
 ---
 
-## 🚀 Next Phase
-
-After completing EDA, the project proceeds to **Hypothesis Testing**, where statistical tests such as:
-
-- One Sample t-Test
-- Independent t-Test
-- Paired t-Test
-- Chi-Square Test
-- ANOVA
-
-will be performed based on the research questions and dataset.
-
----
-
 ## 📌 Project Status
 
 ✅ Exploratory Data Analysis Completed  
