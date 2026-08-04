@@ -65,7 +65,10 @@ The following analysis has been performed:
 
 ---
 
-## 📌 Project Status
+# 👨‍💻 Author
+### Abhishek Kumar  
+#### B.Tech – Computer Science & Engineering
 
-✅ Exploratory Data Analysis Completed  
-⏳ Hypothesis Testing In Progress
+📧 Email: abhishekkumar0720056@gmail.com
+💼 LinkedIn: www.linkedin.com/in/abhishek-kumar-780872299
+🐙 GitHub: [github.com/your-username](https://github.com/abhiverma9756)
