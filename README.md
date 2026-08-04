@@ -66,8 +66,8 @@ The following analysis has been performed:
 ---
 
 # 👨‍💻 Author
-### Abhishek Kumar  
-#### B.Tech – Computer Science & Engineering
+## Abhishek Kumar  
+### B.Tech – Computer Science & Engineering
 
 📧 Email: abhishekkumar0720056@gmail.com
 💼 LinkedIn: www.linkedin.com/in/abhishek-kumar-780872299
