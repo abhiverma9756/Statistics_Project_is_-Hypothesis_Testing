@@ -20,6 +20,7 @@ The EDA process helps uncover meaningful insights and ensures that the data is c
 - Study data distributions
 - Identify relationships between variables
 - Prepare the dataset for hypothesis testing
+- So many things..
 
 ---
 
@@ -51,6 +52,7 @@ The following analysis has been performed:
 - Seaborn
 - SciPy (for later hypothesis testing)
 - Jupyter Notebook
+- scipy
 
 ---
 
