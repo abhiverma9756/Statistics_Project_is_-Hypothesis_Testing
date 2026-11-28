@@ -17,7 +17,7 @@ The EDA process helps uncover meaningful insights and ensures that the data is c
 - Generate descriptive statistics
 - Analyze categorical and numerical variables
 - Detect outliers
-- Study data distributions
+- Studyy data distributions
 - Identify relationships between variables
 - Prepare the dataset for hypothesis testing
 - So many things..
